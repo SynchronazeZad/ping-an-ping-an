@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>หมวดเมนู | เผ่งอัง เผ่งอัง</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data/catalog.js" defer="defer"></script>
+    <script src="scripts/category.js" defer="defer"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+    <header class="site-header">
+      <div class="page site-bar">
+        <a id="shop-brand" class="site-name" href="index.html">PING-AN PING-AN</a>
+        <a id="shop-facebook" class="header-facebook-button" target="_blank" rel="noopener noreferrer" aria-label="ดูเพจ Facebook ของร้าน (เปิดแท็บใหม่)">
+          <img src="media/images/facebook-logo.svg" alt="" width="20" height="20" />
+          ดูเพจ Facebook
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" class="page category-page" tabindex="-1">
+      <header class="category-header">
+        <a class="back-link" href="index.html#categories">
+          <span class="arrow arrow-back" aria-hidden="true"></span> กลับไปเลือกหมวด
+        </a>
+        <h1 id="category-title">หมวดเมนู</h1>
+        <p id="category-description" class="category-description"></p>
+      </header>
+
+      <ul id="menu-list" class="menu-grid"></ul>
+      <p id="menu-empty" class="category-description" hidden="hidden">
+        ยังไม่มีเมนูในหมวดนี้
+      </p>
+
+      <noscript>
+        <p>เปิด JavaScript ในเบราว์เซอร์เพื่อดูรายการเมนู</p>
+      </noscript>
+    </main>
+
+    <template id="menu-card-template">
+      <li>
+        <article class="menu-card">
+          <a class="menu-card-body menu-detail-link">
+            <h2></h2>
+            <p class="menu-description"></p>
+          </a>
+        </article>
+      </li>
+    </template>
+  </body>
+</html>

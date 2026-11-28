@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>รายละเอียดเมนู | เผ่งอัง เผ่งอัง</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data/catalog.js" defer="defer"></script>
+    <script src="scripts/menu.js" defer="defer"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+    <header class="site-header">
+      <div class="page site-bar">
+        <a id="shop-brand" class="site-name" href="index.html">PING-AN PING-AN</a>
+        <a id="shop-facebook" class="header-facebook-button" target="_blank" rel="noopener noreferrer" aria-label="ดูเพจ Facebook ของร้าน (เปิดแท็บใหม่)">
+          <img src="media/images/facebook-logo.svg" alt="" width="20" height="20" />
+          ดูเพจ Facebook
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" class="page menu-page" tabindex="-1">
+      <a id="menu-back" class="back-link" href="index.html#categories">
+        <span class="arrow arrow-back" aria-hidden="true"></span>
+        <span id="menu-back-label">กลับไปเลือกหมวด</span>
+      </a>
+
+      <div id="menu-hero" class="menu-hero">
+        <div class="menu-hero-copy">
+          <h1 id="menu-title">รายละเอียดเมนู</h1>
+          <p id="menu-intro" class="menu-intro"></p>
+          <div id="menu-actions" class="menu-actions" hidden="hidden">
+            <a id="menu-order" class="button order-button" target="_blank" rel="noopener noreferrer">
+              สั่งซื้อทาง Facebook <span class="arrow" aria-hidden="true"></span>
+            </a>
+            <a id="menu-post" class="facebook-link" target="_blank" rel="noopener noreferrer" hidden="hidden"></a>
+          </div>
+          <nav id="menu-category-nav" aria-label="หมวดของเมนู" hidden="hidden">
+            <ul id="menu-categories" class="menu-category-list"></ul>
+          </nav>
+        </div>
+      </div>
+
+      <section id="menu-varieties" class="menu-section" hidden="hidden">
+        <h2>รสชาติและไส้</h2>
+        <ul class="menu-list"></ul>
+      </section>
+
+      <section id="menu-ingredients" class="menu-section" hidden="hidden">
+        <h2>วัตถุดิบ</h2>
+        <ul class="menu-list"></ul>
+      </section>
+
+      <section id="menu-steps" class="menu-section" hidden="hidden">
+        <h2>ขั้นตอนการทำ</h2>
+        <ol class="recipe-steps"></ol>
+      </section>
+
+      <section id="menu-video-section" class="menu-section" hidden="hidden">
+        <h2>วิดีโอวิธีทำ</h2>
+      </section>
+
+      <noscript>
+        <p>เปิด JavaScript ในเบราว์เซอร์เพื่อดูรายละเอียดเมนู</p>
+      </noscript>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>เผ่งอัง เผ่งอัง | อาหารเทศกาลและขนมมงคล</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data/catalog.js" defer="defer"></script>
+    <script src="scripts/home.js" defer="defer"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+    <header class="site-header">
+      <div class="page site-bar">
+        <a id="shop-brand" class="site-name" href="index.html">PING-AN PING-AN</a>
+        <a id="shop-facebook" class="header-facebook-button" target="_blank" rel="noopener noreferrer" aria-label="ดูเพจ Facebook ของร้าน (เปิดแท็บใหม่)">
+          <img src="media/images/facebook-logo.svg" alt="" width="20" height="20" />
+          ดูเพจ Facebook
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" class="page home-page" tabindex="-1">
+      <section class="hero" aria-labelledby="shop-name">
+        <div class="hero-copy">
+          <h1 id="shop-name">เผ่งอัง เผ่งอัง</h1>
+          <p id="shop-description" class="intro"></p>
+          <a class="button" href="#categories">
+            ดูหมวดเมนู <span class="arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <figure class="hero-image">
+          <img
+            src="media/images/bak-chang-cover.jpg"
+            alt="บ๊ะจ่างห่อใบไผ่จากภาพปกเพจเผ่งอัง เผ่งอัง"
+            width="960"
+            height="541"
+          />
+          <figcaption>บ๊ะจ่าง · ภาพปกจากเพจร้าน</figcaption>
+        </figure>
+      </section>
+
+      <section id="categories" class="categories" aria-labelledby="category-heading" tabindex="-1">
+        <h2 id="category-heading">เลือกหมวดเมนู</h2>
+        <ul id="category-list" class="category-grid"></ul>
+        <noscript>
+          <p>เปิด JavaScript ในเบราว์เซอร์เพื่อดูหมวดเมนู</p>
+        </noscript>
+      </section>
+    </main>
+
+    <template id="category-card-template">
+      <li>
+        <a class="category-card">
+          <div>
+            <h3></h3>
+            <p></p>
+          </div>
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+      </li>
+    </template>
+  </body>
+</html>

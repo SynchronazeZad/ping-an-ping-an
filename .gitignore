@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep example configuration)
+.env
+.env.*
+!.env.example
+
+# Generated builds and caches
+dist/
+build/
+coverage/
+.cache/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
