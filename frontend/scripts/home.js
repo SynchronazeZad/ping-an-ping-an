@@ -65,9 +65,15 @@ categoryList.after(browse)
 
 const guide = document.createElement('section')
 guide.className = 'ordering-guide'
+guide.id = 'contact'
 guide.setAttribute('aria-labelledby', 'ordering-heading')
 guide.innerHTML = '<div class="guide-intro"><h2 id="ordering-heading">สอบถามและสั่งซื้อ</h2><p>ติดต่อร้านผ่าน Facebook เพื่อสอบถามรอบรับรายการ ราคา และวิธีรับอาหาร</p></div><ol class="order-steps"><li><h3>เลือกเมนู</h3><p>ดูภาพ รายละเอียด และไส้ของเมนูที่สนใจ</p></li><li><h3>ส่งรายการให้ร้าน</h3><p>แจ้งชื่อเมนู ไส้ จำนวน และวันที่ต้องการ</p></li><li><h3>ยืนยันการสั่งซื้อ</h3><p>ตรวจสอบราคา รอบรับรายการ และวิธีรับอาหารกับร้าน</p></li></ol>'
-document.getElementById('main-content').append(guide)
+const journalPreview = document.createElement('section');
+journalPreview.className = 'home-story';
+journalPreview.innerHTML = '<h2>เรื่องราวที่อยากส่งต่อ</h2><div><p>อาหารเจจานแรก ความทรงจำบนโต๊ะอาหาร และความตั้งใจในครัวของครอบครัว คือส่วนหนึ่งของอาหารทุกเทศกาลที่เราทำ</p><a href="journal.html">อ่านบันทึกจากครัว</a> · <a href="craft.html">รู้จักความพิถีพิถันของเรา</a></div>';
+document.getElementById('main-content').append(journalPreview, guide);
+const businessNote = document.createElement('p'); businessNote.className = 'business-note'; businessNote.innerHTML = 'ต้องการสั่งล่วงหน้า สั่งจำนวนมาก หรือสอบถามความร่วมมือทางธุรกิจ แจ้งเมนู จำนวน และวันที่ต้องการกับร้านทาง <a href="https://www.facebook.com/pingpingun" target="_blank" rel="noopener noreferrer">Facebook เผ่งอัง เผ่งอัง</a>';
+guide.append(businessNote);
 const footer = document.createElement('footer')
 footer.className = 'site-footer page'
 footer.innerHTML = '<p>เผ่งอัง เผ่งอัง</p><p>อาหารเทศกาลและขนมมงคล</p>'

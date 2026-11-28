@@ -176,3 +176,31 @@ p { overflow-wrap: anywhere; }
   .menu-row-link { gap: 0.8rem; }
   .menu-thumb { flex-basis: 5rem; width: 5rem; }
 }
+
+/* Family heritage content uses the existing shop palette and type. */
+.brand-nav { display:flex; flex-wrap:wrap; gap:0 1.6rem; padding-block:.35rem .65rem; }
+.brand-nav a { display:inline-flex; align-items:center; min-height:44px; font-size:.95rem; text-decoration:none; color:var(--muted); }
+.brand-nav a:hover,.brand-nav a[aria-current] { color:var(--wine); text-decoration:underline; }
+.hero-motto { font-family:var(--display); font-size:clamp(1.25rem,2vw,1.65rem); margin-top:1rem; line-height:1.7; }
+.home-story { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:2rem 4rem; margin-block:clamp(3rem,6vw,5rem); padding-block:2rem; border-top:1px solid var(--line); }
+.home-story h2 { color:var(--wine); font-size:clamp(1.7rem,3vw,2.6rem); }
+.home-story p { max-width:65ch; color:var(--muted); margin-bottom:1rem; }
+.home-story a,.story-page a { color:var(--wine); display:inline-block; padding-block:.5rem; }
+.story-page { padding-block:clamp(2rem,5vw,4rem) 5rem; }
+.story-page h1 { max-width:24ch; color:var(--wine); font-size:clamp(2rem,4vw,3.6rem); }
+.story-lead { max-width:65ch; margin-top:1.2rem; color:var(--muted); font-size:1.25rem; }
+.story-chapter { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:1.5rem 4rem; border-top:1px solid var(--line); padding-top:2rem; margin-top:3rem; }
+.story-chapter h2,.journal-entry h2 { color:var(--wine); font-size:clamp(1.5rem,2.8vw,2rem); }
+.story-chapter p,.journal-entry p { max-width:70ch; margin-bottom:1.1rem; }
+.story-ending { margin-top:3rem; padding:clamp(1.5rem,4vw,3rem); background:var(--wine); color:var(--cream); }
+.story-ending p { font-family:var(--display); font-size:clamp(1.4rem,3vw,2rem); }
+.story-ending a { color:var(--cream); margin-top:1rem; }
+.craft-photo { margin-top:2.5rem; max-width:50rem; }
+.craft-photo img { width:100%; height:auto; }
+.craft-photo figcaption { font-size:.9rem; color:var(--muted); margin-top:.5rem; }
+.journal-entry { max-width:70ch; margin-top:3rem; border-top:1px solid var(--line); padding-top:2rem; }
+.journal-entry h2 { margin-bottom:1rem; }
+.festival-reading { padding-left:1.25rem; }
+.business-note { grid-column:1/-1; max-width:70ch; color:var(--muted); }
+.story-page .order-button { color:var(--cream); margin-top:2rem; }
+@media(max-width:47rem){ .home-story,.story-chapter { grid-template-columns:minmax(0,1fr); gap:1.25rem; } .brand-nav { gap:0 1.1rem; } .brand-nav a { font-size:.875rem; } }
