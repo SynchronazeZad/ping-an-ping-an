@@ -95,6 +95,13 @@ if (!selectedMenu) {
   menuIntro.textContent = 'ลิงก์นี้อาจระบุเมนูไม่ถูกต้อง เลือกหน้าแรกด้านบนเพื่อดูรายการของร้านอีกครั้ง'
   addCrumb('ไม่พบเมนู')
 } else {
+  const canonical = document.createElement('link')
+  canonical.rel = 'canonical'
+  canonical.href = 'https://ping-an-ping-an.vercel.app/menu.html?menu=' + encodeURIComponent(selectedMenu.id)
+  const description = document.createElement('meta')
+  description.name = 'description'
+  description.content = selectedMenu.name + ' จาก ' + catalog.shop.name + ' · ' + selectedMenu.description
+  document.head.append(canonical, description)
   document.title = selectedMenu.name + ' | ' + catalog.shop.name
   menuTitle.textContent = selectedMenu.name
   menuIntro.textContent = selectedMenu.description.replace('ตามโพสต์ของร้าน', '')

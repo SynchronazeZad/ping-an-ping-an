@@ -1,4 +1,3 @@
-document.title = catalog.shop.name + ' | อาหารเทศกาลและขนมมงคล'
 const shopHeading = document.getElementById('shop-name')
 shopHeading.replaceChildren(...catalog.shop.name.split(/(\s+)/).map((part) => {
   if (!part.trim()) return part

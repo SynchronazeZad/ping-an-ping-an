@@ -15,6 +15,13 @@ breadcrumb.querySelector('[aria-current]').textContent = category?.name || 'ไ�
 document.querySelector('.category-header .back-link').replaceWith(breadcrumb)
 
 if (category) {
+  const canonical = document.createElement('link')
+  canonical.rel = 'canonical'
+  canonical.href = 'https://ping-an-ping-an.vercel.app/category.html?category=' + encodeURIComponent(category.id)
+  const description = document.createElement('meta')
+  description.name = 'description'
+  description.content = category.name + ' จาก ' + catalog.shop.name + ' · ' + category.description
+  document.head.append(canonical, description)
   document.title = category.name + ' | ' + catalog.shop.name
   categoryTitle.textContent = category.name
   categoryDescription.textContent = category.description
