@@ -11,7 +11,7 @@ const seasonalSweetsPost = {
 const catalog = {
   shop: {
     name: 'เผ่งอัง เผ่งอัง',
-    brand: 'PING-AN PING-AN',
+    brand: 'เผ่งอัง เผ่งอัง',
     description: 'เผ่งอังๆ ทำอาหารจีนและขนมมงคลโฮมเมดสำหรับวันไหว้และมื้อพร้อมหน้าของครอบครัว',
     facebookUrl: 'https://www.facebook.com/pingpingun',
   },
